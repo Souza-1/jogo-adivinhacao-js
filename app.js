@@ -30,7 +30,7 @@ function jogarAdvinhacao() {
     
     if (min > max) {
         [min, max] = [max, min];
-        alert(`Valores invertidos! Ajustei o intervalor para entre ${min} e ${max}.`);
+        alert(`Valores invertidos! Ajustei o intervalo para entre ${min} e ${max}.`);
     } else if (min === max) {
         alert(`Mínimo e máximo são iguais (${min}). O número secreto está ${min}!`);
     }
